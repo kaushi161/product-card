@@ -1,0 +1,106 @@
+* { box-sizing: border-box; font-family: Poppins; }
+body { background: linear-gradient(135deg,#00b4db,#0083b0); padding: 30px; }
+h1 { color: white; text-align: center; }
+
+.top-bar {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.top-bar input { padding: 8px; width: 220px; }
+.cart { background: white; padding: 6px 14px; border-radius: 20px; cursor: pointer; }
+
+.form-box {
+  background: white;
+  max-width: 350px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 12px;
+}
+.form-box input, .form-box button { width: 100%; margin-bottom: 8px; padding: 8px; }
+.form-box button { background: #00aaff; color: white; border: none; cursor: pointer; }
+
+.product-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,.2);
+  animation: fadeUp .5s;
+}
+
+.product-card img { width: 100%; height: 160px; object-fit: cover; }
+.product-info { padding: 12px; text-align: center; }
+.price { font-weight: bold; color: #00aaff; }
+
+.actions button {
+  margin: 4px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.edit { background: #28a745; color: white; }
+.delete { background: #dc3545; color: white; }
+.cart-btn { background: #ffc107; }
+
+.cart-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.cart-box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+}
+.cart-item {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 6px 0;
+  gap: 8px;
+}
+
+.cart-img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.qty-controls button {
+  padding: 2px 6px;
+  margin: 0 2px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+
+@keyframes fadeUp { from { opacity:0; transform: translateY(20px); } to { opacity:1; } }

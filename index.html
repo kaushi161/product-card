@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product CRUD + Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Our Products</h1>
+
+<div class="top-bar">
+  <input type="text" placeholder="Search..." onkeyup="searchProduct(this.value)">
+  <div class="cart" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</div>
+</div>
+
+<div class="form-box">
+  <input type="hidden" id="editId">
+  <input id="name" placeholder="Product name">
+  <input id="description" placeholder="Description">
+  <input id="price" placeholder="Price ($)">
+  <input id="image" placeholder="Image path">
+  <button onclick="saveProduct()">Save Product</button>
+</div>
+
+<p id="count"></p>
+
+<div class="product-container" id="productContainer"></div>
+
+<!-- CART MODAL -->
+<div class="cart-modal" id="cartModal">
+  <div class="cart-box">
+    <h3>My Cart</h3>
+    <div id="cartItems"></div>
+    <p id="cartTotal"></p>
+    <button onclick="closeCart()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
